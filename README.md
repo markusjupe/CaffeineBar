@@ -2,6 +2,8 @@
 
 A tiny macOS menu bar app that keeps your Mac awake. It runs `caffeinate -di` (prevents idle sleep and display sleep), optionally for a set time.
 
+![CaffeineBar menu](screenshot.png)
+
 ## Features
 
 - Lives in the menu bar (no Dock icon)
